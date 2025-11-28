@@ -1,0 +1,77 @@
+/* Container */
+.container {
+  max-width: 450px;
+  margin: 40px auto;
+  padding: 20px;
+  font-family: Arial, sans-serif;
+  background: #f7f7f7;
+  border-radius: 10px;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+}
+
+/* Title */
+.title {
+  font-size: 24px;
+  font-weight: bold;
+  margin-bottom: 15px;
+  text-align: center;
+}
+
+/* Course List */
+.list {
+  background: white;
+  border-radius: 8px;
+  overflow: hidden;
+  box-shadow: 0 3px 8px rgba(0,0,0,0.1);
+}
+
+/* Individual Item */
+.list-item {
+  padding: 12px 15px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  border-bottom: 1px solid #e0e0e0;
+  cursor: grab;
+  transition: background 0.2s ease;
+}
+
+.list-item:hover {
+  background: #f0f0f0;
+}
+
+/* Number badge */
+.number {
+  background: #e3e3e3;
+  padding: 6px 10px;
+  border-radius: 6px;
+  font-size: 14px;
+  margin-right: 10px;
+}
+
+/* Course name */
+.course {
+  flex-grow: 1;
+  font-size: 16px;
+  font-weight: 500;
+}
+
+/* Drag icon */
+.drag {
+  font-size: 18px;
+  opacity: 0.4;
+}
+
+/* Updated order section */
+.subtitle {
+  margin-top: 20px;
+  font-size: 20px;
+  font-weight: bold;
+}
+
+.order {
+  margin-top: 10px;
+  padding-left: 20px;
+  line-height: 1.8;
+  font-size: 16px;
+}
